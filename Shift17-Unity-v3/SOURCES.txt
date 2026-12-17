@@ -1,0 +1,76 @@
+﻿СМЕНА 17   /   ИСТОЧНИКИ
+
+Учебные тексты, упражнения, сюжет и геометрия института созданы для игры.
+Семантика языка сверялась с Microsoft Learn. Методика повторения использует
+рекомендацию IES по возвращению к ранее изученным темам в коротких проверках.
+
+Массивы, индексация и длина
+https://learn.microsoft.com/ru-ru/dotnet/csharp/language-reference/builtin-types/arrays
+
+Сложение, счётчик и остаток
+https://learn.microsoft.com/ru-ru/dotnet/csharp/language-reference/operators/arithmetic-operators
+
+Граничные сравнения
+https://learn.microsoft.com/ru-ru/dotnet/csharp/language-reference/operators/comparison-operators
+
+Условные операторы
+https://learn.microsoft.com/ru-ru/dotnet/csharp/language-reference/statements/selection-statements
+
+Циклы for и while
+https://learn.microsoft.com/ru-ru/dotnet/csharp/language-reference/statements/iteration-statements
+
+Оператор return
+https://learn.microsoft.com/ru-ru/dotnet/csharp/language-reference/statements/jump-statements
+
+Логическое И и ИЛИ
+https://learn.microsoft.com/ru-ru/dotnet/csharp/language-reference/operators/boolean-logical-operators
+
+Unity Mesh
+https://docs.unity3d.com/2022.3/Documentation/ScriptReference/Mesh.html
+
+Unity Input.inputString
+https://docs.unity3d.com/2022.3/Documentation/ScriptReference/Input-inputString.html
+
+Unity Cursor.lockState
+https://docs.unity3d.com/2022.3/Documentation/ScriptReference/Cursor-lockState.html
+
+Unity BuildPipeline.BuildPlayer
+https://docs.unity3d.com/2022.3/Documentation/ScriptReference/BuildPipeline.BuildPlayer.html
+
+IES / WWC. Повторение с извлечением информации из памяти, раздел 5b
+https://ies.ed.gov/ncee/wwc/PracticeGuide/1
+
+Unity 2022.3.62f3. Версия и установочные пакеты
+https://unity.com/releases/editor/whats-new/2022.3.62f3
+
+Шрифт DejaVu Sans и DejaVu Sans Mono, условия в FONTS.txt
+https://dejavu-fonts.github.io/
+
+Дополнительный проигрыватель Raylib-cs 7.0.2 и raylib 5.5
+https://www.nuget.org/packages/Raylib-cs/7.0.2
+https://www.raylib.com/
+
+Локальные функции и размеры прямоугольных массивов
+https://learn.microsoft.com/ru-ru/dotnet/csharp/programming-guide/classes-and-structs/local-functions
+https://learn.microsoft.com/ru-ru/dotnet/api/system.array.getlength
+
+Сетевые пакеты и остановка воспроизведения
+https://learn.microsoft.com/ru-ru/dotnet/api/system.net.sockets.udpclient
+https://docs.unity3d.com/2022.3/Documentation/ScriptReference/AudioSource.Stop.html
+
+Маскоты Kenney, Cube Pets. Лицензия CC0 1.0.
+https://kenney.nl/
+https://github.com/shorepine/kenney/tree/HEAD/3d/cube-pets
+https://creativecommons.org/publicdomain/zero/1.0/
+Исходные модели animal-fox, animal-penguin, animal-fish, animal-panda,
+animal-bee и animal-bunny вместе с colormap.png преобразованы в Heads.bytes.
+Масштаб и цвета адаптированы для костюмов. Тело, жесты и одежда созданы для игры.
+
+Герои «Аркады» и «Сказок» созданы для этой игры. Их геометрия, цвета,
+анимации и одежда заданы в Assets/Scripts/Masquerade.cs и Characters.cs.
+Для Тостика модель создана самостоятельно. Материалы Sketchfab не включены.
+
+26 сюжетных записей синтезированы в Timbrica. Голос «Оксана», русский язык.
+https://timbrica.com/ru/text-to-speech
+Звук создан искусственным интеллектом. Реплики разделены по паузам
+и преобразованы в Ogg Vorbis. Во время игры интернет для озвучки не нужен.

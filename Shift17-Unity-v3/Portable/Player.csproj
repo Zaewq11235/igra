@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><TargetFramework>net8.0</TargetFramework><AllowUnsafeBlocks>true</AllowUnsafeBlocks><OutputType>WinExe</OutputType><AssemblyName>Echo17</AssemblyName></PropertyGroup>
+ <ItemGroup>
+ <Content Include="*.glsl" CopyToOutputDirectory="PreserveNewest"/>
+ <PackageReference Include="Raylib-cs" Version="7.0.2"/>
+ <Compile Include="../Assets/Scripts/*.cs" Exclude="../Assets/Scripts/Institute.cs" />
+ <Content Include="../Assets/Resources/*.*" Exclude="../Assets/Resources/*.meta;../Assets/Resources/*.shader" Link="Data/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest"/>
+ </ItemGroup>
+</Project>
